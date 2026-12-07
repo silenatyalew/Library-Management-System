@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <!-- Top Action Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#1565C0"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Book Catalog"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnAddBook"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="+ Add Book"
+            android:textSize="12sp"
+            android:backgroundTint="#2E7D32"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Search Bar -->
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Search by title, author..."
+            android:background="#FFFFFF"
+            android:paddingHorizontal="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Filter Chips -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <Button android:layout_width="wrap_content" android:layout_height="36dp" android:text="All" android:backgroundTint="#1565C0" android:textSize="12sp" android:layout_marginRight="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="36dp" android:text="Programming" android:backgroundTint="#E0E0E0" android:textColor="#333333" android:textSize="12sp" android:layout_marginRight="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="36dp" android:text="AI" android:backgroundTint="#E0E0E0" android:textColor="#333333" android:textSize="12sp" android:layout_marginRight="8dp"/>
+            <Button android:layout_width="wrap_content" android:layout_height="36dp" android:text="DB" android:backgroundTint="#E0E0E0" android:textColor="#333333" android:textSize="12sp"/>
+        </LinearLayout>
+
+        <ListView
+            android:id="@+id/lvBooks"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#FFFFFF"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:elevation="8dp">
+
+        <Button android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Home" style="?android:attr/borderlessButtonStyle" android:textColor="#666666"/>
+        <Button android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Books" style="?android:attr/borderlessButtonStyle" android:textColor="#1565C0"/>
+        <Button android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Members" style="?android:attr/borderlessButtonStyle" android:textColor="#666666"/>
+        <Button android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Reports" style="?android:attr/borderlessButtonStyle" android:textColor="#666666"/>
+    </LinearLayout>
+
+</LinearLayout>
